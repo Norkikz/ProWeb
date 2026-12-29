@@ -1,0 +1,165 @@
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+img,svg{display:block}img{max-width:100%;height:auto}
+ul,ol{list-style:none;padding:0}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+.saltar{position:absolute;left:-999px;z-index:20;background:#fff;color:#0863c4;padding:.75rem 1rem}.saltar:focus{left:1rem;top:1rem}
+.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.msx{stroke:none}
+.wa{width:22px;height:22px;fill:currentColor;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* ProWeb Tecnologic: blanca, colores sólidos
+   azul #0863c4: acciones · tinta #0d1b2e: títulos · pizarra #4c5b6f: apoyo
+   celeste claro #eaf2fb: portada · tinta: pie · niebla #f3f6f9: paneles */
+body{--l:#d3dde8;--t2:#4c5b6f;--m:#0d1b2e;--az:#0863c4;font:400 1rem/1.55 "Lexend","Segoe UI",sans-serif;color:var(--m);background:#fff;scrollbar-color:#8db9e6 #fff}
+::selection{background:#0863c4;color:#fff}
+:focus-visible{outline:2px solid #0863c4;outline-offset:3px}
+.ancho{width:min(1240px,100% - 3rem);margin-inline:auto}
+main>section{margin-bottom:clamp(2.75rem,5vw,4.25rem)}
+h1,h2,h3,.franja b{font-family:"Staatliches","Segoe UI",sans-serif}
+h2{font-size:1.7rem;font-weight:600;line-height:1.2;letter-spacing:-.015em}
+.metal{display:inline-flex;align-items:center;justify-content:space-between;gap:1.6rem;min-height:50px;padding:.6rem 1.25rem;background:var(--az);color:#fff;font-weight:500;text-decoration:none;border-radius:3px;transition:background-color .2s}
+.metal:hover{background:#064f9e}
+.pil{border-radius:99px;gap:.9rem;min-height:44px;padding:.4rem 1.2rem}
+.txt{display:inline-flex;align-items:center;gap:.7rem;min-height:44px;text-decoration:none;color:var(--az);font-weight:500}.txt:hover{text-decoration:underline;text-underline-offset:.35em}
+.cab{position:relative;z-index:3;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:92px}
+.cab .metal{justify-self:end}
+.marca{display:flex;align-items:center;gap:.8rem;text-decoration:none;justify-self:start}.marca svg{width:52px}.marca span{font-weight:600;font-size:1.15rem;letter-spacing:.09em;line-height:1.15}.marca small{display:block;font-size:.7rem;letter-spacing:.2em;font-weight:500;color:var(--az)}
+nav{display:flex;gap:2.2rem}nav a{text-decoration:none;color:#2c405c;padding:.6rem 0}nav a:hover{color:var(--az)}
+.hero{position:relative;height:min(100svh - 130px,620px);min-height:520px;display:flex;align-items:center;overflow:hidden;background:#eaf2fb}
+/* --w: ancho del notebook; la imagen es más ancha porque incluye la sombra */
+.hero__n{--w:min(56vw,820px,max(690px,calc((100svh - 130px)*1.35)));position:absolute;right:calc(max(-1vw,(100vw - 1240px)/2 - 70px) - var(--w)*.2105 - clamp(8px,1.7vw,24px));top:calc(50% - 30px);width:calc(var(--w)*1.2105);max-width:none;height:auto;transform:translateY(-50%)}
+.hero__t{position:relative;z-index:2;padding-bottom:48px}
+h1{max-width:8.6em;font-size:clamp(2.8rem,4.9vw,4.4rem);font-weight:700;line-height:1.08;letter-spacing:-.025em}
+.hero__t p{max-width:42ch;margin:1.4rem 0 1.9rem;font-size:1.2rem;line-height:1.5;color:var(--t2)}
+.acc{display:flex;flex-wrap:wrap;gap:.8rem 1.8rem;align-items:center}
+.panel,.franja{border:1px solid var(--l);border-radius:14px;background:#f3f6f9}
+main>.hero{margin-bottom:0}
+main>.franja{background:#fff;position:relative;z-index:3;margin-top:-58px;display:grid;grid-template-columns:repeat(4,1fr);padding:1.6rem 0}
+.franja div{text-align:center;padding:.2rem 1rem}.franja div+div{border-left:1px solid var(--l)}.franja .ic{margin:0 auto .4rem;font-size:1.5rem;stroke-width:2.200}.franja b{display:block;font-size:1.5rem;font-weight:600;line-height:1.3;letter-spacing:-.01em}.franja span{color:var(--t2)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.6rem}
+.carta{position:relative;overflow:hidden;border:1px solid var(--l);border-radius:14px;text-decoration:none;isolation:isolate}
+.carta img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover;background:#fff}
+.carta div{padding:1.7rem 1.3rem 1.6rem}.carta h3{font-size:1.35rem;font-weight:600;line-height:1.2;letter-spacing:-.01em}.carta p{margin-top:.45rem;font-size:.94rem;line-height:1.4;color:var(--t2)}
+/* Informativos, sin enlace: con el mouse, el cuadro crece */
+.carta{background:#fff;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s}
+@media(hover:hover) and (min-width:701px){.carta:hover{transform:scale(1.05);z-index:2;border-color:#8fb4e0}}
+@media(prefers-reduced-motion:reduce){.carta{transition:none}}
+.caps{display:grid;grid-template-columns:1fr 1fr;gap:2rem 1.8rem;margin-top:1rem;padding-top:1.7rem;border-top:1px solid var(--l)}
+.caps li{display:grid;grid-template-columns:40px 1fr;gap:1rem}.caps .ic{font-size:2rem;stroke-width:1.800}.caps h3{font-size:1.12rem;font-weight:600;letter-spacing:0}.caps p{margin-top:.2rem;font-size:.95rem;line-height:1.45;color:var(--t2)}
+
+
+.pie{background:var(--m);color:#fff;font-size:.98rem}
+.pie__g{display:grid;grid-template-columns:1.7fr 1fr 1.2fr 1.2fr;gap:2.5rem;padding-block:4rem 3.25rem}
+.pie .marca small{color:#8fc2f7}.pie__m p{margin-top:1.3rem;max-width:26ch;color:#b7c4d4}
+.pie h2{margin-bottom:.8rem;font-size:1rem;letter-spacing:0}
+.pie nav{display:block}.pie address{font-style:normal}.pie li{color:#b7c4d4;line-height:1.4;padding:.35rem 0}.pie li a{display:inline-block;padding:0;color:inherit;text-decoration:none}.pie li a:hover{color:#fff;text-decoration:underline;text-underline-offset:.3em}
+.pie :focus-visible{outline-color:#8fc2f7}
+.pie__b{display:flex;justify-content:space-between;gap:.75rem 2rem;flex-wrap:wrap;padding-block:1.4rem;border-top:1px solid #2b3b52;color:#b7c4d4;font-size:.92rem}.pie__ms{display:flex;align-items:center;gap:.6rem}.pie__ms svg{width:16px;height:16px}
+@media(max-width:1020px){.ancho{width:calc(100% - 2.25rem)}.cab{grid-template-columns:1fr auto;min-height:76px}.cab nav{display:none}.marca svg{width:42px}
+.hero{height:auto;min-height:0;display:block;padding:3rem 0 4rem}.hero__n{--w:min(100vw,640px);position:static;display:block;margin:-.75rem 0 -1rem calc((100vw - var(--w))/2 + 6px);transform:none}.hero__t{padding-top:0}h1{font-size:clamp(2.5rem,10.8vw,4.4rem)}
+main>.hero{margin-bottom:0}
+main>.franja{background:#fff;margin-top:-2.5rem;grid-template-columns:1fr 1fr;row-gap:1.4rem}.franja div:nth-child(3){border-left:0}.franja b{font-size:1.35rem}
+.pie__g{grid-template-columns:1fr 1fr;gap:2.25rem 1.5rem;padding-block:3rem 2.5rem}.pie__m{grid-column:1/-1}.pie__g address{grid-column:1/-1}.pie li{padding:.5rem 0}}
+@media(max-width:480px){.caps{grid-template-columns:1fr;gap:1.5rem}}
+@media(max-width:700px){.tres{grid-template-columns:1fr}.carta div{padding-block:1.3rem 1.4rem}}
+@media(min-width:701px) and (max-width:1020px){.carta img{aspect-ratio:1.4}.pie__g{grid-template-columns:1fr 1.2fr 1.2fr}.pie__g address{grid-column:auto}}
+@media(max-width:350px){.cab .pil{padding-inline:.9rem;gap:.55rem}.marca{gap:.55rem}}
+
+/* Tipografía: Staatliches en títulos, Lexend en textos */
+body{font-family:"Lexend","Segoe UI",sans-serif;font-weight:300}
+.metal,.txt,.marca span,.marca small{font-weight:400}
+h1,h2,h3,.franja b,.carta h3,.caps h3,.pie h2{font-family:"Staatliches","Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.05}
+h1{max-width:7.5em;font-size:clamp(3.6rem,7.2vw,6.4rem);line-height:.95;letter-spacing:0}
+h2{font-size:2.4rem}
+.franja b{font-size:1.95rem;line-height:1.2}
+.carta h3{font-size:1.8rem}
+.caps h3{font-size:1.45rem;letter-spacing:.02em}
+.pie h2{font-size:1.35rem;letter-spacing:.03em}
+.hero__t p{font-size:1.12rem}
+.carta p,.caps p{font-size:.9rem}
+.franja span{font-size:.95rem}
+nav a{font-size:.95rem}
+@media(max-width:700px){h1{font-size:clamp(2.6rem,14vw,5rem)}h2{font-size:2.1rem}.franja b{font-size:1.7rem}}
+@media(min-width:701px) and (max-width:1020px){.carta h3{font-size:1.5rem}}
+
+
+
+/* Ritmo entre apartados: títulos grandes y línea divisoria */
+.tres{margin-top:1.5rem}
+main>.franja{margin-bottom:clamp(3.5rem,6.5vw,6rem)}
+body{overflow-x:clip}
+
+/* Apartados: mismo aire arriba y abajo, separados por una línea fina de punta a punta */
+main>.ap{margin:0;padding-block:clamp(5.5rem,10.4vw,9.4rem)}
+.ap:focus{outline:0}
+.ap+.ap{border-top:1px solid #d5d9de}
+.ap h2{font-size:clamp(2.9rem,4.9vw,4.3rem);line-height:.95}
+main>.franja{margin-bottom:0}
+/* Qué es ProWeb: título arriba y el texto al mismo ancho que el cuadro de la portada */
+.ap .pro h2{text-align:center;font-size:clamp(3.4rem,5.9vw,5.3rem)}
+.pro__t{margin-top:1.75rem}
+.pro__t p{color:var(--t2);font-size:1.2rem;line-height:1.55;text-wrap:pretty}.pro__t p+p{margin-top:1rem}.pro__t .gran{color:var(--m);font-size:1.6rem;line-height:1.4}
+/* Los títulos van un poco más arriba, sin mover lo que tienen debajo */
+main>#soluciones,main>#cotizar{padding-top:clamp(4rem,8.2vw,7.4rem)}
+main>#proweb{padding-block:clamp(4.9rem,9.2vw,8.3rem)}
+main>#soluciones{padding-block:clamp(3.25rem,5.9vw,5.3rem) clamp(4rem,7.2vw,6.5rem)}
+#soluciones .carta{border-color:#dcdcdc}
+#soluciones .tres{margin-top:3.4rem;column-gap:clamp(1.5rem,2.8vw,2.5rem)}
+#cotizar .caps{grid-template-columns:repeat(3,1fr);border-top:0;gap:2.6rem 2.5rem;margin-top:1.1rem;padding-top:2.6rem}
+#cotizar .caps li{grid-template-columns:52px 1fr;gap:1.1rem}#cotizar .caps .ic{font-size:2.7rem;stroke-width:1.7}
+#cotizar .caps h3{font-size:1.85rem}#cotizar .caps p{margin-top:.3rem;font-size:1.06rem;line-height:1.45;text-wrap:pretty}
+
+/* Pie en computador: casi todo el ancho, con las columnas repartidas de borde a borde */
+@media(min-width:1021px){.pie .ancho{width:min(1760px,100% - clamp(4rem,7vw,8rem))}
+.pie__g{grid-template-columns:repeat(4,auto);justify-content:space-between;padding-block:4.5rem 3.75rem}
+.pie{font-size:1.05rem}.pie h2{font-size:1.6rem}.pie .marca svg{width:66px}.pie .marca span{font-size:1.42rem}.pie .marca small{font-size:.86rem}.pie__b{font-size:.98rem}}
+.pie nav a{font-size:inherit}
+
+/* ---------- Celular y tablet ---------- */
+@media(max-width:1020px){
+main>.franja{grid-template-columns:repeat(4,1fr);row-gap:0}.franja div:nth-child(3){border-left:1px solid var(--l)}
+}
+@media(min-width:701px) and (max-width:1020px){
+.hero{display:flex;height:470px;padding:0}h1{font-size:7.2vw}.hero__t p{max-width:32ch}
+.hero__n{--w:56vw;position:absolute;margin:0;transform:translateY(-50%)}
+}
+@media(max-width:700px){
+/* Cabecera: WhatsApp en un círculo */
+.cab{min-height:66px}
+.cab .pil{width:46px;height:46px;min-height:0;padding:0;justify-content:center;border-radius:50%}.cab .pil span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.cab .pil .wa{width:25px;height:25px}
+/* Portada: título, notebook y un solo botón */
+.hero{display:flex;flex-direction:column;align-items:center;padding:1.75rem 0 3.6rem}
+.hero__t{display:contents}.hero__t p,.hero .txt{display:none}
+h1{max-width:none;font-size:calc((100vw - 2.25rem)*.215);line-height:.9;white-space:nowrap}h1 span{display:block;font-size:.671em;line-height:.98}
+.hero__n{--w:94vw;order:1;align-self:flex-start;margin:-.4rem 0 -.4rem calc((100vw - var(--w))/2 - 4px)}
+.hero .acc{order:2;width:calc(100% - 2.25rem)}.hero .metal{width:100%;justify-content:center;min-height:52px}.hero .metal .ic{display:none}
+/* Franja: cuatro en una fila */
+main>.franja{margin-top:-2.1rem;padding:.95rem 0 .85rem}
+.franja div{padding:0 .2rem}.franja .ic{margin-bottom:.25rem;font-size:1.3rem}.franja .msx{font-size:1.05rem;margin-block:.125rem .375rem}.franja b{font-size:clamp(1rem,4.7vw,1.5rem)}
+.franja span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* Pie compacto */
+.pie{font-size:.95rem}
+.pie__g{display:flex;flex-direction:column;gap:0;padding-block:2rem 0}
+.pie__m p{display:none}.pie .pie__s{display:none}.pie nav h2{display:none}
+.pie address{order:2;margin-top:1.5rem}.pie address h2{margin-bottom:.35rem;font-size:1.25rem}
+.pie address ul{display:grid;grid-template-columns:auto auto;justify-content:space-between;column-gap:1rem}
+.pie li{padding:0}.pie li a,.pie address li{display:flex;align-items:center;min-height:42px}
+.pie nav{order:3;margin-top:1rem;border-top:1px solid #2b3b52}.pie nav ul{display:flex;gap:2.2rem;padding-block:.35rem}.pie nav li{color:#fff}
+.pie__b{flex-direction:column;align-items:flex-start;gap:.4rem;padding-block:1rem 1.5rem;font-size:.84rem}
+}
+@media(max-width:350px){.pie{font-size:.86rem}}
+
+/* Apartados en tablet y celular */
+@media(max-width:1020px){#cotizar .caps{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+main>.ap{padding-block:5.25rem}main>#proweb{padding-block:4.65rem}main>#soluciones,main>#cotizar{padding-top:4.25rem}main>#soluciones{padding-block:3.25rem 4rem}
+.ap .pro h2{font-size:clamp(2.9rem,15vw,4rem)}.pro__t p{font-size:1.08rem}
+#soluciones .tres{margin-top:2.1rem}#cotizar .caps{margin-top:.85rem}
+#cotizar .caps li{grid-template-columns:46px 1fr;gap:1rem}#cotizar .caps .ic{font-size:2.45rem}#cotizar .caps h3{font-size:1.7rem}#cotizar .caps p{font-size:1rem}
+.pro__t{margin-top:1.1rem}
+.pro__t .gran{font-size:1.3rem}
+.pie nav ul{gap:1.8rem}
+}
+@media(max-width:480px){#cotizar .caps{grid-template-columns:1fr;gap:1.3rem;padding-top:1.5rem}}
